@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Disaster Rescue Drone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🚁 AI Disaster Rescue Drone</h1>
+        <p>Smart Disaster Detection & Rescue System</p>
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Drone</a>
+        <a href="#">Disaster Detection</a>
+        <a href="#">Rescue Map</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h2>Rescue Dashboard</h2>
+
+
+        <!-- DASHBOARD CARDS -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>🚁 Drone Status</h3>
+                <p id="droneStatus">Online</p>
+            </div>
+
+
+            <div class="card">
+                <h3>🔋 Battery</h3>
+                <p id="battery">85%</p>
+            </div>
+
+
+            <div class="card">
+                <h3>🚨 Disaster Status</h3>
+                <p id="disasterStatus">No Disaster Detected</p>
+            </div>
+
+
+            <div class="card">
+                <h3>👥 Victims Detected</h3>
+                <p id="victims">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- IMAGE ANALYSIS -->
+        <section class="analysis">
+
+            <h2>📸 Disaster Image Analysis</h2>
+
+            <p class="description">
+                Upload a disaster image for AI analysis.
+            </p>
+
+            <div class="upload-area">
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/*"
+                >
+
+                <button
+                    type="button"
+                    onclick="analyzeImage()"
+                >
+                    Analyze Image
+                </button>
+
+            </div>
+
+
+            <!-- IMAGE PREVIEW -->
+            <div class="preview-container">
+
+                <img
+                    id="imagePreview"
+                    src=""
+                    alt="Image Preview"
+                >
+
+            </div>
+
+
+            <!-- RESULT -->
+            <div
+                id="result"
+                class="result"
+            >
+                AI analysis result will appear here.
+            </div>
+
+        </section>
+
+
+        <!-- DRONE INFORMATION -->
+        <section class="drone-info">
+
+            <h2>🚁 Drone Information</h2>
+
+            <div class="info-grid">
+
+                <div>
+                    <strong>Drone ID</strong>
+                    <p>DRONE-001</p>
+                </div>
+
+                <div>
+                    <strong>Status</strong>
+                    <p id="infoStatus">Active</p>
+                </div>
+
+                <div>
+                    <strong>Battery</strong>
+                    <p id="infoBattery">85%</p>
+                </div>
+
+                <div>
+                    <strong>Location</strong>
+                    <p>Mission Area</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>AI Disaster Rescue Drone © 2026</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
